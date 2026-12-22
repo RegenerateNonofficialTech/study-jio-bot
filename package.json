@@ -20,11 +20,11 @@
     "secret:generate": "node -e \"console.log(require('crypto').randomBytes(48).toString('base64url'))\""
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261101.0",
-    "@types/node": "^22.0.0",
-    "tsx": "^4.20.0",
-    "typescript": "^5.9.0",
-    "vitest": "^3.2.0",
-    "wrangler": "^4.40.0"
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.176.0"
   }
 }
